@@ -1,6 +1,6 @@
 cask "proxmoxbar" do
-  version "3.0.2"
-  sha256 "5ed41996a6bc6242389d6b3b10770faa489077510f98cec618c126f893968716"
+  version "3.0.3"
+  sha256 "3ef689dcf0b8d5cc7abd07e029cb3913432cce0ac81e9c0b3e1f54e2b7260741"
 
   url "https://github.com/ryzenixx/proxmoxbar-macos/releases/download/v#{version}/ProxmoxBar.dmg"
   name "ProxmoxBar"
